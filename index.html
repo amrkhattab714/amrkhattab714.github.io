@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F2EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101619'/%3E%3Crect x='13' y='7' width='6' height='18' rx='3' fill='%23D9AE72'/%3E%3C/svg%3E">
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+<title>خطاب | مرايات تاتش بتنور ولوازم سيكوريت ودبل جلاس</title>
+<meta name="description" content="خطاب — تصنيع وتجارة مرايات تاتش بإضاءة، لوازم دبل جلاس، وتجارة وتوزيع جميع مستلزمات السيكوريت. اطلب عرض سعر حسب المقاس.">
+<style>
+:root{
+  --ink:#14181B;
+  --ink-2:#232A2E;
+  --limestone:#F5F2EC;
+  --paper:#FFFFFF;
+  --muted:#6C736D;
+  --line:#E3DED3;
+  --brass:#9A6C33;
+  --brass-soft:#D9AE72;
+  --glow:#F0BE78;
+  --glass:#2C4B4E;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(20,24,27,.04), 0 8px 24px -12px rgba(20,24,27,.10);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--limestone);
+  color:var(--ink);
+  font-family:"Noto Sans Arabic","Tajawal","Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4,.kufi{font-family:"Noto Kufi Arabic","Tajawal","Cairo","Noto Sans Arabic",sans-serif;line-height:1.5;text-wrap:balance}
+p,.lead,.card-note,.cat-desc{text-wrap:pretty}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.wrap{width:100%;max-width:720px;margin:0 auto;padding:0 18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:rgba(245,242,236,.88);
+  -webkit-backdrop-filter:saturate(140%) blur(12px);
+  backdrop-filter:saturate(140%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{display:flex;align-items:center;gap:10px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 auto}
+.brand-mark{
+  flex:0 0 36px;width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(150deg,#2B3439,#101619 62%,#2C4B4E);
+  display:grid;place-items:center;position:relative;
+  box-shadow:inset 0 0 0 1px rgba(217,174,114,.35);
+}
+.brand-mark::before{
+  content:"";width:12px;height:20px;border-radius:6px;
+  background:linear-gradient(170deg,#F7EEDC,#C9A26A 55%,#F7EEDC);
+  box-shadow:0 0 12px 2px rgba(240,190,120,.45);
+}
+.brand-name{display:flex;flex-direction:column;justify-content:center;min-width:0;flex:1 1 auto}
+.brand-word{font-weight:800;font-size:17.5px;line-height:1.3;letter-spacing:.01em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.brand-word .ltr{color:inherit;font-weight:700;letter-spacing:.02em}
+.brand-word i{font-style:normal;color:var(--brass);font-weight:600}
+.brand-sub{font-size:11.5px;color:var(--muted);line-height:1.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding-bottom:1px}
+.btn-top{
+  margin-inline-start:auto;flex:0 0 auto;
+  display:inline-flex;align-items:center;gap:6px;
+  min-height:38px;padding:0 14px;border-radius:11px;
+  background:var(--ink);color:#F7F3EA;
+  font-size:13.5px;font-weight:600;
+}
+.btn-top svg{flex:0 0 auto}
+
+/* ---------- hero ---------- */
+.hero{padding:26px 0 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:12px;font-weight:600;color:var(--brass);
+  background:rgba(154,108,51,.07);
+  border:1px solid rgba(154,108,51,.18);
+  border-radius:999px;padding:4px 11px 4px 12px;
+  margin-bottom:14px;
+}
+.eyebrow i{width:5px;height:5px;border-radius:50%;background:var(--brass-soft);display:block}
+h1{
+  margin:0 0 12px;
+  font-size:clamp(25px,7.7vw,34px);
+  font-weight:800;
+  line-height:1.42;
+  letter-spacing:0;
+}
+h1 em{font-style:normal;color:var(--brass);white-space:nowrap}
+h1 br{line-height:0}
+.lead{margin:0 0 20px;color:#4C534E;font-size:16px;line-height:1.9}
+.cta-row{display:flex;flex-direction:column;gap:9px}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:0 20px;border-radius:14px;
+  font-size:16px;font-weight:600;border:1px solid transparent;
+  transition:transform .12s ease;
+}
+.btn:active{transform:scale(.99)}
+.btn-primary{background:var(--ink);color:#F8F4EB;box-shadow:0 6px 18px -10px rgba(20,24,27,.6)}
+.btn-primary .ico{color:var(--brass-soft)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:#D5CFC1}
+.trust-line{
+  display:flex;align-items:flex-start;gap:7px;justify-content:center;
+  margin-top:11px;font-size:12.5px;line-height:1.7;color:var(--muted);
+}
+.trust-line svg{margin-top:4px}
+.trust-line svg{flex:0 0 auto;color:var(--brass)}
+
+/* ---------- mirror stage ---------- */
+.stage{
+  position:relative;margin-top:22px;height:238px;border-radius:22px;overflow:hidden;
+  background:
+    radial-gradient(90% 70% at 74% 26%, rgba(44,75,78,.55), transparent 60%),
+    radial-gradient(120% 120% at 50% 120%, rgba(240,190,120,.14), transparent 60%),
+    linear-gradient(165deg,#1B2226 0%,#101518 55%,#191F23 100%);
+  box-shadow:var(--shadow), inset 0 0 0 1px rgba(255,255,255,.05);
+}
+.stage-glow{
+  position:absolute;top:24%;left:50%;transform:translateX(-50%);
+  width:150px;height:150px;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,190,120,.55),rgba(240,190,120,0) 68%);
+  filter:blur(6px);
+}
+.mirror{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:104px;height:158px;border-radius:52px;
+  background:linear-gradient(168deg,#EDE6D8 0%,#C7C0B2 38%,#F8F2E5 54%,#BFB8AA 72%,#E8E1D2 100%);
+  box-shadow:
+    0 0 0 2px rgba(201,162,106,.85),
+    0 0 0 5px rgba(201,162,106,.12),
+    0 0 44px 10px rgba(240,190,120,.30),
+    inset 0 0 22px rgba(255,255,255,.55);
+}
+.mirror::after{
+  content:"";position:absolute;bottom:-13px;left:50%;transform:translateX(-50%);
+  width:34px;height:4px;border-radius:2px;
+  background:rgba(240,190,120,.9);box-shadow:0 0 14px 3px rgba(240,190,120,.55);
+}
+.mirror::before{
+  content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);
+  width:26px;height:2px;border-radius:2px;background:rgba(20,24,27,.22);
+  box-shadow:0 10px 0 rgba(20,24,27,.14), 0 -10px 0 rgba(20,24,27,.14);
+}
+.stage-tag{
+  position:absolute;top:12px;inset-inline-start:12px;
+  font-size:11px;color:rgba(247,243,234,.62);
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);
+  border-radius:999px;padding:3px 9px;
+}
+.stage-caption{
+  position:absolute;bottom:12px;inset-inline-start:14px;inset-inline-end:14px;
+  display:flex;align-items:center;gap:7px;
+  font-size:12.5px;color:rgba(247,243,234,.78);
+}
+.stage-caption span.dot{width:5px;height:5px;border-radius:50%;background:var(--brass-soft);flex:0 0 auto}
+
+/* ---------- sections ---------- */
+.sec{padding:34px 0 0}
+.sec-head{margin-bottom:6px}
+.kicker{
+  display:flex;align-items:center;gap:8px;
+  font-size:11.5px;font-weight:600;color:var(--brass);
+  letter-spacing:.02em;margin-bottom:7px;
+}
+.kicker::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(154,108,51,.28),rgba(154,108,51,0))}
+h2{margin:0;font-size:clamp(20px,5.9vw,26px);font-weight:700;line-height:1.45}
+.sec-note{margin:8px 0 0;font-size:14px;color:var(--muted);line-height:1.8}
+
+/* ---------- category ---------- */
+.cat{padding:24px 0 2px;margin-top:22px;border-top:1px solid var(--line)}
+.cat:first-of-type{margin-top:14px}
+.cat-head{display:flex;align-items:flex-start;gap:11px;margin-bottom:4px}
+.cat-num{
+  flex:0 0 auto;margin-top:5px;
+  font-family:"Noto Kufi Arabic",sans-serif;font-size:11px;font-weight:600;
+  color:var(--brass);border:1px solid rgba(154,108,51,.3);border-radius:999px;
+  padding:1px 8px;line-height:1.7;
+}
+.cat-head h3{margin:0;font-size:18.5px;font-weight:700;line-height:1.5}
+.cat-desc{margin:5px 0 15px;padding-inline-start:0;font-size:14px;color:var(--muted);line-height:1.8}
+.cards{display:grid;gap:9px}
+
+.card{
+  display:flex;align-items:center;gap:14px;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:11px 12px 11px 10px;box-shadow:var(--shadow);
+}
+.thumb{
+  flex:0 0 86px;width:86px;height:86px;border-radius:12px;
+  display:grid;place-items:center;position:relative;overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(20,24,27,.05);
+}
+.thumb::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(150deg,rgba(255,255,255,.55),rgba(255,255,255,0) 55%);
+  pointer-events:none;
+}
+.thumb svg{position:relative;z-index:1}
+.t-warm{background:linear-gradient(148deg,#FCF3E4,#F0DFC4)}
+.t-warm svg{color:#8A6029}
+.t-glass{background:linear-gradient(148deg,#EDF2F0,#DAE6E3)}
+.t-glass svg{color:#2C4B4E}
+.t-steel{background:linear-gradient(148deg,#F0F1F3,#DFE2E6)}
+.t-steel svg{color:#4A545B}
+.card-body{flex:1 1 auto;min-width:0}
+.card-title{
+  margin:0 0 2px;font-family:"Noto Kufi Arabic",sans-serif;
+  font-size:14.5px;font-weight:600;line-height:1.55;
+}
+.card-note{margin:0 0 5px;font-size:12.5px;color:var(--muted);line-height:1.65}
+.card-price{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:12.5px;font-weight:600;color:var(--brass);
+  background:rgba(154,108,51,.07);border-radius:7px;padding:2px 7px;
+}
+
+/* ---------- why ---------- */
+.why{
+  margin:34px 0 0;padding:24px 20px 20px;border-radius:22px;
+  background:
+    radial-gradient(120% 80% at 100% 0%,rgba(44,75,78,.55),transparent 62%),
+    linear-gradient(160deg,#1B2226,#101518);
+  color:#EFE9DE;
+  box-shadow:var(--shadow);
+}
+.why .kicker{color:var(--brass-soft)}
+.why .kicker::after{background:linear-gradient(90deg,rgba(217,174,114,.4),rgba(217,174,114,0))}
+.why h2{color:#FAF6EE;font-size:21px}
+.why-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:0}
+.why-item{display:flex;gap:12px;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.why-item:first-child{border-top:0;padding-top:4px}
+.why-ico{
+  flex:0 0 34px;width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;color:var(--brass-soft);
+  background:rgba(217,174,114,.09);border:1px solid rgba(217,174,114,.18);
+}
+.why-item h4{margin:0 0 2px;font-size:15px;font-weight:600;color:#FAF6EE;line-height:1.6}
+.why-item p{margin:0;font-size:13.5px;line-height:1.8;color:rgba(239,233,222,.68)}
+
+/* ---------- order / contact ---------- */
+.order{margin-top:34px}
+.order-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:22px;
+  padding:20px 18px;box-shadow:var(--shadow);
+}
+.order-card h2{font-size:20px;margin-bottom:6px}
+.order-card .sec-note{margin-top:0}
+.steps{list-style:none;margin:16px 0 18px;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.75;color:#3E453F}
+.steps .n{
+  flex:0 0 22px;width:22px;height:22px;border-radius:50%;margin-top:3px;
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;
+  font-family:"Noto Kufi Arabic",sans-serif;
+  color:var(--brass);background:rgba(154,108,51,.09);border:1px solid rgba(154,108,51,.2);
+}
+.rows{margin:0 0 4px;border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.row .k{font-size:13px;color:var(--muted);flex:0 0 auto}
+.row .v{font-size:13.5px;font-weight:600;text-align:end;min-width:0}
+.ph{
+  font-weight:500;color:#8A8578;font-size:12.5px;
+  background:rgba(154,108,51,.05);border:1px dashed rgba(154,108,51,.24);
+  border-radius:7px;padding:1px 8px;white-space:nowrap;
+}
+
+/* ---------- policies ---------- */
+.info{padding:34px 0 0}
+.info details{
+  border-bottom:1px solid var(--line);
+}
+.info details:first-of-type{border-top:1px solid var(--line)}
+.info details:last-of-type{border-bottom:0}
+.info summary{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:15px 2px;cursor:pointer;list-style:none;
+  font-family:"Noto Kufi Arabic",sans-serif;font-size:14.5px;font-weight:600;
+}
+.info summary::-webkit-details-marker{display:none}
+.info summary .plus{color:var(--brass);flex:0 0 auto;transition:transform .15s ease}
+.info details[open] summary .plus{transform:rotate(45deg)}
+.info .body{padding:0 2px 16px;font-size:13.5px;color:#4C534E;line-height:1.9}
+.info .body p{margin:0 0 8px}
+.info .body p:last-child{margin-bottom:0}
+.draft{
+  display:inline-block;font-size:11px;font-weight:600;color:var(--brass);
+  background:rgba(154,108,51,.08);border:1px solid rgba(154,108,51,.22);
+  border-radius:6px;padding:1px 7px;margin-bottom:7px;
+}
+
+/* ---------- footer ---------- */
+footer{margin-top:34px;padding:22px 0 30px;border-top:1px solid var(--line)}
+.foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0;margin-bottom:12px}
+.foot-links a{font-size:13.5px;font-weight:600;color:#3E453F;padding:4px 0}
+.foot-links span.sep{color:#C9C3B5;margin:0 9px;font-size:12px}
+.foot-note{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.foot-brand{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.foot-brand .brand-mark{flex:0 0 28px;width:28px;height:28px;border-radius:9px}
+.foot-brand .brand-mark::before{width:9px;height:15px;border-radius:5px}
+.foot-brand b{font-size:13.5px;font-weight:700;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+.foot-brand b i{font-style:normal;color:var(--brass);font-weight:600}
+
+section[id]{scroll-margin-top:76px}
+
+@media (min-width:600px){
+  .cards{grid-template-columns:1fr 1fr}
+  .cta-row{flex-direction:row}
+  .cta-row .btn{flex:1}
+  .stage{height:300px}
+  .mirror{width:130px;height:198px;border-radius:65px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style id="app-styles">
+/* ============================================================
+   إضافات التطبيق — الدخول بـ Pi وشيت الطلب
+   بتستخدم نفس ألوان وخطوط التصميم الأصلي فوق
+   ============================================================ */
+
+html.sheet-open{overflow:hidden}
+
+/* أي عنصر عليه display في الـ CSS بيلغي تأثير الخاصية hidden،
+   فالكتابة دي بترجّعها تشتغل زي ما المفروض في كل الموقع */
+[hidden]{display:none !important}
+
+/* ---------- شريط حساب Pi ---------- */
+.pi-strip{
+  margin-top:14px;padding:13px 14px;border:1px solid var(--line);border-radius:14px;
+  background:var(--paper);box-shadow:var(--shadow);display:grid;gap:11px;
+}
+.pi-head{display:flex;align-items:flex-start;gap:10px;min-width:0}
+.pi-ico{
+  flex:0 0 30px;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(154,108,51,.08);border:1px solid rgba(154,108,51,.2);color:var(--brass);
+  font-family:"Noto Kufi Arabic",sans-serif;font-size:15px;font-weight:700;line-height:1;
+}
+.pi-txt{min-width:0;flex:1 1 auto}
+.pi-txt > b{display:block;font-size:13.5px;font-weight:700;line-height:1.55;overflow-wrap:anywhere}
+.pi-txt > b .ltr{font-weight:700}
+.pi-txt > span{display:block;margin-top:2px;font-size:11.5px;line-height:1.75;color:var(--muted);overflow-wrap:anywhere}
+.btn-pi{
+  width:100%;min-height:44px;border-radius:11px;border:0;background:var(--ink);color:#F7F3EA;
+  font:inherit;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;
+  gap:7px;cursor:pointer;
+}
+.btn-pi[disabled]{opacity:.45;cursor:default}
+.pi-sign{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;color:var(--brass-soft)}
+
+/* ---------- كارت المنتج بقى قابل للضغط ---------- */
+.card{cursor:pointer}
+.card:active{transform:scale(.995)}
+.card:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.pi-price{background:rgba(44,75,78,.07);color:var(--glass)}
+
+/* ---------- شيت الطلب ---------- */
+.sheet-wrap{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center}
+.sheet-wrap[hidden]{display:none}
+.sheet-veil{position:absolute;inset:0;background:rgba(20,24,27,.5)}
+.sheet{
+  position:relative;width:100%;max-width:520px;max-height:92vh;max-height:92dvh;
+  display:flex;flex-direction:column;background:var(--limestone);
+  border-radius:22px 22px 0 0;box-shadow:0 -10px 40px -14px rgba(20,24,27,.45);overflow:hidden;
+}
+.sheet-top{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:15px 16px 12px;border-bottom:1px solid var(--line);flex:0 0 auto;
+}
+.sheet-top h3{margin:0;font-size:17px;font-weight:700}
+.sheet-x{
+  flex:0 0 34px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+  background:var(--paper);color:var(--ink);font-size:19px;line-height:1;display:grid;
+  place-items:center;cursor:pointer;padding:0;
+}
+.sheet-body{padding:14px 16px 4px;overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1 1 auto;min-height:0}
+.sheet-foot{
+  flex:0 0 auto;padding:12px 16px calc(14px + env(safe-area-inset-bottom));
+  border-top:1px solid var(--line);background:var(--limestone);display:grid;gap:9px;
+}
+.sheet-note{margin:0;font-size:11.5px;line-height:1.7;color:var(--muted);text-align:center}
+/* display:grid/block فوق بتلغي تأثير [hidden]، فبنكسره صريح */
+.sheet-body[hidden],.sheet-foot[hidden]{display:none}
+.sheet-note:empty{display:none}
+
+/* ---------- الحقول ---------- */
+.field{margin:0 0 13px}
+.field-label{display:block;font-size:12.5px;font-weight:600;color:#3E453F;margin-bottom:6px}
+.field-label .opt{font-weight:500;color:var(--muted)}
+.input{
+  width:100%;min-height:48px;padding:11px 13px;border:1px solid #D5CFC1;border-radius:12px;
+  background:var(--paper);font:inherit;font-size:15px;color:var(--ink);
+  appearance:none;-webkit-appearance:none;
+}
+.input::placeholder{color:#A9A296}
+.input:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 3px rgba(154,108,51,.14)}
+textarea.input{min-height:78px;resize:vertical;line-height:1.7}
+select.input{
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%236C736D' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:left 14px center;padding-left:36px;
+}
+.input[aria-invalid="true"]{border-color:#B4472F;background:#FDF7F5}
+.field-err{display:none;margin:5px 0 0;font-size:11.5px;line-height:1.6;color:#B4472F}
+.field-err.on{display:block}
+
+/* ---------- تم الدفع ---------- */
+.sheet-done{padding:26px 18px calc(24px + env(safe-area-inset-bottom));text-align:center;display:grid;gap:10px;justify-items:center}
+.sheet-done[hidden]{display:none}
+.done-ico{
+  width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(44,75,78,.08);border:1px solid rgba(44,75,78,.22);color:var(--glass);
+}
+.sheet-done h4{margin:0;font-size:17px;font-weight:700}
+.sheet-done p{margin:0;font-size:13px;color:var(--muted);line-height:1.85}
+.done-id{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:var(--ink);
+  background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:3px 9px;direction:ltr;
+}
+
+/* ---------- تنبيه ---------- */
+#toast{
+  position:fixed;left:50%;transform:translate(-50%,12px);bottom:18px;z-index:120;
+  max-width:min(92vw,420px);background:var(--ink);color:#F7F3EA;font-size:12.5px;line-height:1.7;
+  padding:10px 14px;border-radius:12px;box-shadow:0 10px 30px -12px rgba(20,24,27,.6);
+  opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (min-width:600px){
+  .sheet-wrap{align-items:center}
+  .sheet{border-radius:22px}
+}
+
+</style>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="خطاب دوت بي — الرئيسية">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">
+        <span class="brand-word"><span class="ltr">khattab<i>.pi</i></span></span>
+        <span class="brand-sub">مرايات تاتش ولوازم سيكوريت</span>
+      </span>
+    </a>
+    <a class="btn-top" href="#order" data-order-open="">
+      <svg width="15" height="15" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4.5c-6.4 0-11.5 4.5-11.5 10 0 3 1.5 5.6 3.9 7.4L7 27.5l5.1-2.2c1.2.3 2.5.5 3.9.5 6.4 0 11.5-4.5 11.5-10S22.4 4.5 16 4.5Z"/></svg>
+      اطلب
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ hero ============ -->
+  <section class="hero" aria-labelledby="h-hero">
+    <span class="eyebrow"><i></i> تصنيع وتجارة وتوزيع</span>
+    <h1 id="h-hero">مرايات تاتش <em>بتنوّر</em><br>وكل لوازم السيكوريت</h1>
+    <p class="lead">نصنّع مرايات التاتش بإضاءة، ونورّد لوازم الدبل جلاس، ونتاجر ونوزّع جميع مستلزمات السيكوريت في مصر.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#order" data-order-open="">
+        <svg class="ico" width="19" height="19" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4.5c-6.4 0-11.5 4.5-11.5 10 0 3 1.5 5.6 3.9 7.4L7 27.5l5.1-2.2c1.2.3 2.5.5 3.9.5 6.4 0 11.5-4.5 11.5-10S22.4 4.5 16 4.5Z"/><path d="M12.4 11.2c1.6 3.4 3.6 5.4 7 7"/></svg>
+        اطلب عرض سعر على واتساب
+      </a>
+      <a class="btn btn-ghost" href="#categories">شوف الأقسام</a>
+    </div>
+    <p class="trust-line">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      الأسعار حسب المقاس والكمية — ابعت مقاساتك
+    </p>
+    <div class="pi-strip" id="piStrip">
+      <div class="pi-head">
+        <span class="pi-ico" aria-hidden="true">&#960;</span>
+        <div class="pi-txt">
+          <b id="piTitle">سجّل الدخول بـ Pi</b>
+          <span id="piMsg">بنتحقق إن الصفحة مفتوحة جوه Pi Browser…</span>
+        </div>
+      </div>
+      <button class="btn-pi" id="piBtn" type="button" disabled>لحظة…</button>
+    </div>
+
+
+    <div class="stage" role="img" aria-label="رسم توضيحي لمراية تاتش بإضاءة أمامية">
+      <div class="stage-glow" aria-hidden="true"></div>
+      <div class="mirror" aria-hidden="true"></div>
+      <span class="stage-tag">صورة توضيحية</span>
+      <div class="stage-caption"><span class="dot"></span> مراية تاتش بإضاءة — شكل توضيحي، تُستبدل بصورة المنتج</div>
+    </div>
+  </section>
+
+  <!-- ============ categories ============ -->
+  <section class="sec" id="categories" aria-labelledby="h-cats">
+    <div class="sec-head">
+      <div class="kicker">الأقسام</div>
+      <h2 id="h-cats">اختار القسم اللي محتاجه</h2>
+      <p class="sec-note">السعر بيتحدد حسب المقاس والكمية، فكل منتج هنا مكتوب عليه «حسب المقاس» أو «اطلب عرض سعر».</p>
+    </div>
+
+    <article class="cat" aria-labelledby="c1">
+      <div class="cat-head">
+        <span class="cat-num ltr">01</span>
+        <div><h3 id="c1">مرايات تاتش بتنوّر</h3></div>
+      </div>
+      <p class="cat-desc">مرايات بإضاءة، تُصنّع على المقاس المطلوب وبأشكال مختلفة.</p>
+      <div class="cards" id="cards-c1">
+      </div>
+    </article>
+
+    <article class="cat" aria-labelledby="c2">
+      <div class="cat-head">
+        <span class="cat-num ltr">02</span>
+        <div><h3 id="c2">لوازم دبل جلاس</h3></div>
+      </div>
+      <p class="cat-desc">مستلزمات تركيب الدبل جلاس: مفصلات، كلامبات، كوالين ومقابض.</p>
+      <div class="cards" id="cards-c2">
+      </div>
+    </article>
+
+    <article class="cat" aria-labelledby="c3">
+      <div class="cat-head">
+        <span class="cat-num ltr">03</span>
+        <div><h3 id="c3">مستلزمات السيكوريت</h3></div>
+      </div>
+      <p class="cat-desc">تجارة وتوزيع مستلزمات السيكوريت للمحلات والمقاولين وأصحاب الورش.</p>
+      <div class="cards" id="cards-c3">
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ why ============ -->
+  <section class="why" aria-labelledby="h-why">
+    <div class="kicker">ليه تشتري مننا</div>
+    <h2 id="h-why">تصنيع، وتوصيل، ومتابعة للتركيب</h2>
+    <ul class="why-list">
+      <li class="why-item">
+        <span class="why-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span>
+        <div>
+          <h4>تصنيع</h4>
+          <p>المرايات بتتصنّع عندنا على المقاس اللي تطلبه، فمش لازم تدور على مقاس جاهز.</p>
+        </div>
+      </li>
+      <li class="why-item">
+        <span class="why-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7h11v9h-11z"/><path d="M13.5 10h4l3.5 3v3h-7.5"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></span>
+        <div>
+          <h4>توصيل</h4>
+          <p>بنوصّل الطلب لعملائنا في مصر، وموعد التسليم بيتحدد معاك وقت تأكيد الطلب.</p>
+        </div>
+      </li>
+      <li class="why-item">
+        <span class="why-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 8.4a4.2 4.2 0 0 1 5.4-5.3l-2.6 2.6 1.9 1.9 2.6-2.6a4.2 4.2 0 0 1-5.3 5.4L6.4 21.6a1.9 1.9 0 0 1-2.7-2.7z"/></svg></span>
+        <div>
+          <h4>دعم في التركيب</h4>
+          <p>بنقولك اللوازم المطلوبة للتركيب، ونساعدك تختار الأنسب لشغلك.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ order ============ -->
+  <section class="order" id="order" aria-labelledby="h-order">
+    <div class="order-card">
+      <div class="kicker">الطلب</div>
+      <h2 id="h-order">اطلب عرض سعر بمقاساتك</h2>
+      <ol class="steps">
+        <li><span class="n ltr">1</span><span>ابعت المقاس والكمية على واتساب.</span></li>
+        <li><span class="n ltr">2</span><span>نأكد معاك السعر والتوفر وموعد التسليم.</span></li>
+        <li><span class="n ltr">3</span><span>التنفيذ، وبعدها التسليم.</span></li>
+      </ol>
+      <a class="btn btn-primary" href="#order" data-order-open="">
+        <svg class="ico" width="19" height="19" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4.5c-6.4 0-11.5 4.5-11.5 10 0 3 1.5 5.6 3.9 7.4L7 27.5l5.1-2.2c1.2.3 2.5.5 3.9.5 6.4 0 11.5-4.5 11.5-10S22.4 4.5 16 4.5Z"/><path d="M12.4 11.2c1.6 3.4 3.6 5.4 7 7"/></svg>
+        اطلب على واتساب
+      </a>
+      <div class="rows" id="contactRows" style="margin-top:16px">
+        <div class="row" id="rowWhatsapp"><span class="k">واتساب</span><span class="v"></span></div>
+        <div class="row" id="rowPhone"><span class="k">الهاتف</span><span class="v"></span></div>
+        <div class="row" id="rowPlace"><span class="k">المكان</span><span class="v"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ info ============ -->
+  <section class="info" id="policies" aria-labelledby="h-info">
+    <div class="kicker">معلومات</div>
+    <h2 id="h-info" class="sr">معلومات وسياسات</h2>
+
+    <details id="refund">
+      <summary>الاستبدال والإرجاع <span class="plus" aria-hidden="true">+</span></summary>
+      <div class="body">
+        <p>المرايات والمقاسات الخاصة بتتنفّذ على الطلب، فمش بترجع إلا لو فيها عيب تصنيع أو وصلت مخالفة للمقاس اللي اتفقنا عليه.</p>
+        <p>قبل ما التنفيذ يبدأ بنبعتلك المقاس والسعر مكتوبين، والتنفيذ ما بيبدأش غير بعد موافقتك.</p>
+        <p>لو المنتج فيه عيب تصنيع: كلّمنا على واتساب ومعاك صورة أو فيديو للعيب، وإحنا نستبدله أو نرجّع قيمته على حسابنا.</p>
+        <p>لو المقاس اللي وصلك مخالف للمقاس اللي كتبته في الطلب، بنستبدله من غير أي تكلفة عليك.</p>
+        <p>اللوازم المورّدة (مفصلات، كلامبات، كوالين، مقابض) بترجع زي ما هي في علبتها بعد فحصها، والمدة بنتفق عليها وقت الطلب.</p>
+        <p>الاستبدال أو الإرجاع بيتم بعد ما نتأكد من حالة المنتج، وبنحدد معاك ميعاد الاستلام.</p>
+      </div>
+    </details>
+
+    <details id="privacy">
+      <summary>الخصوصية <span class="plus" aria-hidden="true">+</span></summary>
+      <div class="body">
+        <p>اللي بتكتبه في نموذج الطلب (الاسم، رقم التليفون، المحافظة، المقاسات، الملاحظات) بنستخدمه لتنفيذ طلبك والتواصل معاك بخصوصه بس.</p>
+        <p>لو اخترت الدفع بـ Pi، الدفع بيتم من محفظة Pi بتاعتك جوه Pi Browser. إحنا مش بنشوف بيانات محفظتك ولا بنخزّنها، اللي بيوصلنا هو تأكيد إن الدفعة تمت.</p>
+        <p>مش بنبيع بياناتك ولا بنشاركها مع حد، غير اللي محتاجها تنفيذ الطلب زي شركة الشحن وبالحد اللي يكفي للتسليم.</p>
+        <p>لو حابب نمسح بياناتك بعد ما الطلب يخلص، كلّمنا على واتساب وهنمسحها.</p>
+      </div>
+    </details>
+
+    <details id="contact">
+      <summary>تواصل معنا <span class="plus" aria-hidden="true">+</span></summary>
+      <div class="body">
+        <p>أسرع طريقة للتواصل هي واتساب: ابعت المقاس والكمية وهنرد عليك بعرض سعر.</p>
+        <p>أو ارجع لبلوك الطلب <a href="#order" style="color:var(--brass);font-weight:600">من هنا</a>.</p>
+      </div>
+    </details>
+  </section>
+
+  <!-- ============ footer ============ -->
+  <footer>
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <b><span class="ltr">khattab<i>.pi</i></span></b>
+    </div>
+    <nav class="foot-links" aria-label="روابط الفوتر">
+      <a href="#refund">الاستبدال والإرجاع</a><span class="sep">·</span>
+      <a href="#privacy">الخصوصية</a><span class="sep">·</span>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <p class="foot-note">مرايات تاتش بإضاءة، لوازم دبل جلاس، ومستلزمات سيكوريت — لعملاء في مصر. الأسعار حسب المقاس والكمية.</p>
+  </footer>
+
+</main>
+<!-- ============ شيت الطلب ============ -->
+<div class="sheet-wrap" id="orderSheet" hidden>
+  <div class="sheet-veil" data-sheet-close></div>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-top">
+      <h3 id="sheetTitle">اطلب عرض سعر</h3>
+      <button class="sheet-x" type="button" data-sheet-close aria-label="إغلاق">&times;</button>
+    </div>
+
+    <div class="sheet-body">
+      <div class="field">
+        <label class="field-label" for="fProduct">المنتج</label>
+        <select class="input" id="fProduct"></select>
+        <p class="field-err" id="eProduct"></p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="fName">الاسم</label>
+        <input class="input" id="fName" type="text" autocomplete="name" placeholder="اسمك">
+        <p class="field-err" id="eName"></p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="fPhone">رقم الموبايل (واتساب)</label>
+        <input class="input" id="fPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01001234567" dir="ltr">
+        <p class="field-err" id="ePhone"></p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="fGov">المحافظة</label>
+        <select class="input" id="fGov"></select>
+        <p class="field-err" id="eGov"></p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="fMeas">المقاسات والكمية</label>
+        <textarea class="input" id="fMeas" rows="3" placeholder="مثال: مراية 80 سم عرض و160 سم طول، عدد 2"></textarea>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="fNotes">ملاحظات <span class="opt">(اختياري)</span></label>
+        <textarea class="input" id="fNotes" rows="2" placeholder="أي تفاصيل تانية"></textarea>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <button class="btn btn-primary" type="button" id="btnWa">
+        <svg class="ico" width="19" height="19" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4.5c-6.4 0-11.5 4.5-11.5 10 0 3 1.5 5.6 3.9 7.4L7 27.5l5.1-2.2c1.2.3 2.5.5 3.9.5 6.4 0 11.5-4.5 11.5-10S22.4 4.5 16 4.5Z"/><path d="M12.4 11.2c1.6 3.4 3.6 5.4 7 7"/></svg>
+        ابعت الطلب على واتساب
+      </button>
+      <button class="btn btn-ghost" type="button" id="btnPi"><span class="pi-sign" aria-hidden="true">&#960;</span> ادفع بـ Pi</button>
+      <p class="sheet-note" id="sheetNote" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="sheet-done" id="sheetDone" hidden>
+      <span class="done-ico" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </span>
+      <h4>تم الدفع</h4>
+      <p>وصلنا تأكيد الدفعة من سيرفر Pi. هنكلّمك على واتساب لتأكيد المقاسات وموعد التسليم.</p>
+      <p>رقم الطلب: <span class="done-id" id="doneOrderId"></span></p>
+      <p>المبلغ المدفوع: <span class="done-id" id="doneAmount"></span></p>
+      <button class="btn btn-primary" type="button" id="doneClose" style="width:100%;margin-top:6px">تمام</button>
+    </div>
+  </section>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="config.js"></script>
+<script src="data/products.js"></script>
+<script src="pi.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
